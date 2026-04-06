@@ -1,7 +1,5 @@
 "use client";
 
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import OptimizationHeader from "@/components/Recommendations/OptimizationHeader";
 import SavingsSummaryCard from "@/components/Recommendations/SavingsSummaryCard";
@@ -15,18 +13,15 @@ export default function RecommendationsPage() {
       <Navbar />
 
       <div className="p-6 bg-gray-50 min-h-screen">
-        {/* Header */}
-       <OptimizationHeader />
+        <OptimizationHeader />
 
         <SavingsSummaryCard />
 
-        {/* Table */}
         <ActionableOpportunities />
 
-        {/* Footer */}
         <FooterInsights />
       </div>
-      <Footer/>
+      <Footer />
     </div>
   );
 }

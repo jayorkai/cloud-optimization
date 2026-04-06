@@ -2,9 +2,8 @@ import { Info, CheckCircle2, MoreHorizontal } from "lucide-react";
 
 export default function FooterInsights() {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-6 px-2 pb-8 pt-8" style={{backgroundColor:"#FFFFFF80"}}>
-      
-      {/* Auto-Scale Impact */}
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mt-6 px-2 pb-8 pt-8" style={{ backgroundColor: "#FFFFFF80" }}>
+
       <div className="flex items-start gap-3">
         <Info size={18} className="text-slate-800 mt-0.5" strokeWidth={2} />
         <div className="space-y-1">
@@ -17,7 +16,6 @@ export default function FooterInsights() {
         </div>
       </div>
 
-      {/* Recently Resolved */}
       <div className="flex items-start gap-3">
         <CheckCircle2 size={18} className="text-slate-800 mt-0.5" strokeWidth={2} />
         <div className="space-y-1">
@@ -30,7 +28,6 @@ export default function FooterInsights() {
         </div>
       </div>
 
-      {/* Need Help? */}
       <div className="flex items-start gap-3">
         <div className="mt-1 flex gap-0.5">
           <div className="w-1 h-1 rounded-full bg-blue-600" />

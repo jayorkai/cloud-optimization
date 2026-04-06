@@ -1,11 +1,8 @@
 "use client";
 
 import { Card, CardContent, CardHeader, CardMetric, CardTitle, CardTrend } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
-import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
 import { Wallet, Calendar, Zap, Target } from "lucide-react";
-import { cn } from "@/lib/utils";
 import CostTrendsChart from "@/components/dashbaord/CostTrendsChart";
 import SpendByService from "@/components/dashbaord/SpendByService";
 import TopCostDrivers from "@/components/dashbaord/TopCostDrivers";
@@ -20,7 +17,6 @@ export default function Dashboard() {
     <div className="p-6 bg-gray-50 min-h-screen">
       <h1 className="text-2xl font-bold mb-4">Dashboard Overview</h1>
 
-      {/* Top Cards */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
         <Card>
         <CardHeader icon={Wallet} iconClassName="bg-blue-50 text-blue-600">
@@ -65,14 +61,12 @@ export default function Dashboard() {
       </Card>
       </div>
 
-      {/* Charts */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
       <CostTrendsChart/>
 
       <SpendByService/>
       </div>
 
-      {/* Bottom Section */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <TopCostDrivers/>
 

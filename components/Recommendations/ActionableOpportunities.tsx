@@ -4,7 +4,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import React from "react";
 import RecommendationDetailDrawer from "./RecommendationDetailDrawer";
 
-// 1. Define the shape of your recommendation object
 interface Recommendation {
   title: string;
   sub: string;
@@ -24,11 +23,9 @@ export default function ActionableOpportunities() {
     { title: "Resize Underutilised RDS", sub: "RDS", id: "db-prod-main", issue: "Memory head-room > 60% consistently", cost: "£890.00", saving: "£420.00", priority: "High" },
   ];
 
-  // 2. Add types to your state
   const [selectedItem, setSelectedItem] = React.useState<Recommendation | null>(null);
   const [isDrawerOpen, setIsDrawerOpen] = React.useState(false);
 
-  // 3. Add the type to the parameter 'item'
   const handleExecute = (item: Recommendation) => {
     setSelectedItem(item);
     setIsDrawerOpen(true);
@@ -38,7 +35,6 @@ export default function ActionableOpportunities() {
     <>
       <Card className="border border-gray-100 rounded-[16px] shadow-sm overflow-hidden">
         <CardContent className="p-0">
-          {/* Table Header Section */}
           <div className="p-6 flex justify-between items-center">
             <div>
               <h3 className="text-[20px] font-bold text-slate-900">Actionable Opportunities</h3>
@@ -54,7 +50,6 @@ export default function ActionableOpportunities() {
             </div>
           </div>
 
-          {/* Table */}
           <div className="w-full overflow-x-auto">
             <table className="w-full border-collapse">
               <thead>
@@ -115,7 +110,6 @@ export default function ActionableOpportunities() {
             </table>
           </div>
 
-          {/* Footer */}
           <div className="p-6 border-t border-gray-50 text-center">
             <button className="text-blue-600 font-bold text-[14px] hover:underline">
               View All 44 Recommendations
@@ -124,7 +118,6 @@ export default function ActionableOpportunities() {
         </CardContent>
       </Card>
 
-      {/* 4. Place the drawer inside the fragment so it is part of the return */}
       <RecommendationDetailDrawer 
         open={isDrawerOpen} 
         setOpen={setIsDrawerOpen} 

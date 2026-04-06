@@ -1,8 +1,4 @@
 "use client";
-
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, Area } from "recharts";
 import Navbar from "@/components/Navbar";
 import CostExplorerChart from "@/components/CostExplorer/CostUsageChart";
 import BreakdownTable from "@/components/CostExplorer/BreakdownTable";
@@ -14,8 +10,7 @@ export default function CostExplorer() {
     <div>
       <Navbar />
 
-     <div className="w-full bg-white">
-  {/* Filter Bar */}
+  <div className="w-full bg-white">
   <div className="px-8 py-3 border-b border-gray-100 flex items-center gap-4 text-[13px]">
     <div className="flex items-center gap-2 text-slate-500 font-bold uppercase tracking-wider text-[11px]">
       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -24,7 +19,7 @@ export default function CostExplorer() {
       Filters
     </div>
     
-    <div className="h-4 w-[1px] bg-gray-200 mx-2" />
+    <div className="h-4 w-[1px] bg-gray-200 mx-2" />  
 
     <div className="flex flex-wrap gap-3">
       {[
@@ -50,7 +45,6 @@ export default function CostExplorer() {
     </button>
   </div>
 
-  {/* Header Section */}
   <div className="p-8 bg-white flex justify-between items-start">
     <div className="space-y-1">
       <h1 className="text-[28px] font-bold text-slate-900 tracking-tight leading-none">
@@ -71,18 +65,13 @@ export default function CostExplorer() {
     </div>
   </div>
 </div>
-
-        {/* Chart */}
         <CostExplorerChart />
 
-        {/* Bottom Section */}
         <div className="grid grid-cols-1 lg:grid-cols-4 mt-6 gap-6 p-6">
-  {/* Table: Spans 3 out of 4 columns */}
   <div className="lg:col-span-3">
     <BreakdownTable />
   </div>
 
-  {/* Insights: Spans the remaining 1 column */}
   <div className="lg:col-span-1 mb-4">
     <AutomatedInsights />
   </div>

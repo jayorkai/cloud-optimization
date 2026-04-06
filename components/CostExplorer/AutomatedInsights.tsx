@@ -12,7 +12,6 @@ export default function AutomatedInsights() {
     <Card className="rounded-[20px] border-none bg-[#f8fafc] shadow-sm overflow-hidden">
       <CardContent className="p-8 space-y-6">
         
-        {/* Header */}
         <div className="flex items-center gap-3">
           <TrendingUp className="text-[#257BF4]" size={24} />
           <h3 className="text-[22px] font-bold text-[#257BF4]">
@@ -21,7 +20,6 @@ export default function AutomatedInsights() {
         </div>
 
         <div className="space-y-4">
-          {/* Anomaly Card */}
           <div className="p-5 border border-red-100 rounded-2xl bg-white">
             <div className="flex items-start gap-3">
               <AlertCircle className="text-[#ef4444] mt-0.5" size={18} />
@@ -39,7 +37,6 @@ export default function AutomatedInsights() {
             </div>
           </div>
 
-          {/* Cost Optimization Card */}
           <div className="p-5 border border-emerald-100 rounded-2xl bg-white">
             <div className="flex items-start gap-3">
               <ArrowDownRight className="text-[#10b981] mt-0.5" size={18} />
@@ -57,7 +54,6 @@ export default function AutomatedInsights() {
             </div>
           </div>
 
-          {/* Trend Forecast Card */}
           <div className="p-5 border border-gray-100 rounded-2xl bg-white">
             <div className="flex items-start gap-3">
               <Clock className="text-slate-400 mt-0.5" size={18} />
@@ -76,7 +72,6 @@ export default function AutomatedInsights() {
           </div>
         </div>
 
-        {/* Footer Button */}
         <Button 
           variant="outline" 
           className="w-full py-6 rounded-xl border-gray-200 text-slate-900 font-bold text-[15px] hover:bg-gray-50 bg-white"

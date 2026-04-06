@@ -72,7 +72,6 @@ export default function BreakdownTable() {
   return (
     <Card className="rounded-[20px] border-gray-100 shadow-sm overflow-hidden p-4">
       <CardContent className="p-8">
-        {/* Header Section */}
         <div className="flex justify-between items-center mb-8">
           <h3 className="text-[18px] font-bold text-slate-900">
             Breakdown by Date & Service
@@ -87,7 +86,6 @@ export default function BreakdownTable() {
           </div>
         </div>
 
-        {/* Table Section */}
         <div className="w-full overflow-x-auto">
           <table className="w-full">
             <thead>

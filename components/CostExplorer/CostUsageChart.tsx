@@ -25,13 +25,12 @@ export default function CostUsageChart() {
   return (
     <Card className="rounded-[20px] border-gray-100 shadow-sm">
       <CardContent className="p-8">
-        {/* Header with Triple Toggle */}
         <div className="flex justify-between items-start mb-8">
           <div>
             <h3 className="text-[18px] font-bold text-slate-900">Cost and Usage Over Time</h3>
             <p className="text-gray-500 text-sm mt-1">Visualising daily spending vs resource utilisation</p>
           </div>
-          
+
           <div className="flex bg-[#f1f5f9] p-1 rounded-xl border border-gray-200">
             <button className="px-4 py-1.5 text-sm font-medium text-gray-500">Cost</button>
             <button className="px-4 py-1.5 text-sm font-medium text-gray-500">Usage</button>
@@ -39,57 +38,53 @@ export default function CostUsageChart() {
           </div>
         </div>
 
-        {/* Chart Container */}
         <div className="h-[350px] w-full">
           <ResponsiveContainer width="100%" height="100%">
             <ComposedChart data={data} margin={{ top: 10, right: 10, left: -10, bottom: 0 }}>
               <defs>
                 <linearGradient id="blueGradient" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.1}/>
-                  <stop offset="95%" stopColor="#3b82f6" stopOpacity={0}/>
+                  <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.1} />
+                  <stop offset="95%" stopColor="#3b82f6" stopOpacity={0} />
                 </linearGradient>
               </defs>
-              
+
               <CartesianGrid vertical={false} strokeDasharray="3 3" stroke="#f1f5f9" />
-              
-              <XAxis 
-                dataKey="date" 
-                axisLine={false} 
-                tickLine={false} 
+
+              <XAxis
+                dataKey="date"
+                axisLine={false}
+                tickLine={false}
                 tick={{ fill: '#94a3b8', fontSize: 12 }}
                 dy={15}
               />
-              
-              {/* Left Y-Axis (Cost) */}
-              <YAxis 
+
+              <YAxis
                 yAxisId="left"
-                axisLine={false} 
-                tickLine={false} 
+                axisLine={false}
+                tickLine={false}
                 tick={{ fill: '#94a3b8', fontSize: 12 }}
                 tickFormatter={(val) => `£${val}`}
               />
 
-              {/* Right Y-Axis (Usage) */}
-              <YAxis 
+              <YAxis
                 yAxisId="right"
                 orientation="right"
-                axisLine={false} 
-                tickLine={false} 
+                axisLine={false}
+                tickLine={false}
                 tick={{ fill: '#94a3b8', fontSize: 12 }}
               />
-              
-              <Tooltip 
-                contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgba(0,0,0,0.1)' }} 
+
+              <Tooltip
+                contentStyle={{ borderRadius: '12px', border: 'none', boxShadow: '0 10px 15px -3px rgba(0,0,0,0.1)' }}
               />
-              
-              <Legend 
-                verticalAlign="bottom" 
-                height={36} 
+
+              <Legend
+                verticalAlign="bottom"
+                height={36}
                 iconType="circle"
                 wrapperStyle={{ paddingTop: '30px', fontSize: '12px', fontWeight: 600 }}
               />
 
-              {/* Area Fill for Cost */}
               <Area
                 yAxisId="left"
                 type="monotone"
@@ -98,7 +93,6 @@ export default function CostUsageChart() {
                 stroke="none"
               />
 
-              {/* Blue Line for Cost */}
               <Line
                 yAxisId="left"
                 type="monotone"
@@ -109,7 +103,6 @@ export default function CostUsageChart() {
                 name="Cost (£)"
               />
 
-              {/* Green Line for Usage */}
               <Line
                 yAxisId="right"
                 type="monotone"

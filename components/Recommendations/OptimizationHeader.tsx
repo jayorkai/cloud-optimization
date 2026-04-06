@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 export default function OptimizationHeader() {
   return (
     <div className="w-full space-y-6">
-      {/* Header Section */}
       <div className="flex justify-between items-end">
         <div>
           <h1 className="text-[28px] font-bold text-slate-900 mb-1">
@@ -19,7 +18,6 @@ export default function OptimizationHeader() {
         </div>
 
         <div className="flex items-center gap-4">
-          {/* Avatar Group */}
           <div className="flex -space-x-2">
             {[1, 2, 3].map((i) => (
               <img
@@ -40,7 +38,6 @@ export default function OptimizationHeader() {
         </div>
       </div>
 
-      {/* Filter Bar Card */}
       <div className="bg-white border border-gray-100 rounded-[18px] p-4 shadow-sm flex items-center justify-between">
         <div className="flex items-center gap-4">
           <span className="text-[12px] font-black text-slate-400 uppercase tracking-widest ml-2">
@@ -59,10 +56,8 @@ export default function OptimizationHeader() {
             </span>
           </div>
 
-          {/* Vertical Divider */}
           <div className="h-8 w-[1px] bg-gray-100 mx-2" />
 
-          {/* Custom Styled Selects */}
           <div className="flex gap-3">
             {["All Categories", "All Services", "All Regions"].map((label) => (
               <div key={label} className="relative group">
